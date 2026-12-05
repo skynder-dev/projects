@@ -519,6 +519,37 @@
     "https://www.kiplinger.com/taxes/irs-free-file",
     "https://www.webpronews.com/irs-ends-free-direct-file-program-sparking-tax-equity-debates"
    ]
+  },
+  {
+   "id": "rv_a_gov_bids",
+   "made": "2026-12-05",
+   "title": "Заявки на городские и окружные подряды для мелких фирм",
+   "title_en": "Local government bid help for small firms",
+   "lines": [
+    "Суть: мелкие фирмы (уборка, ландшафт, ремонт) могли бы брать подряды у городов и округов, но не находят объявления и не умеют оформить заявку. Главная беда даже не написать, а найти: фирмы теряют подряды, о которых просто не узнали.",
+    "Писать заявки — забито: на Fiverr десятки исполнителей, многие берут до $50 за заявку, один — $30 в час. Конкурировать ценой бессмысленно.",
+    "Где щель: местный рынок (город, округ, школы) проще федерального: подряды мельче, покупатели рядом, требований к опыту меньше. Города сами вводят программы для мелкого бизнеса (Акрон в 2026, Тампа даёт подряды только сертифицированным мелким местным фирмам).",
+    "Наш вариант: подборка открытых подрядов района Чикаго для мелких фирм одного вида (например, уборка или ландшафт) плюс помощь с заявкой. Опыт владельца в городском управлении здесь — настоящее преимущество, а не слова.",
+    "Проверить до старта: условия сайтов с объявлениями (источник — страницы закупок самих городов, их можно читать), и сколько готовы платить за такую подборку местные фирмы."
+   ],
+   "lines_en": [
+    "Small firms (cleaning, landscaping, repair) could win city/county contracts but cannot find the notices or prepare bids. Finding, not writing, is the main loss.",
+    "Bid writing is crowded: dozens of Fiverr sellers, many at up to $50 per proposal, one at $30/hour. Price competition is pointless.",
+    "Gap: local market is easier than federal — smaller contracts, nearby buyers, lighter past-performance. Cities add small-business programs (Akron 2026; Tampa bids open only to certified small local firms).",
+    "Our angle: a Chicago-area digest of open bids for one trade plus bid help; the owner's city government experience is a real edge.",
+    "Check first: terms of bid sites (cities' own purchasing pages are readable) and what local firms would pay."
+   ],
+   "unknown": "Цены на подписки-подборки подрядов (SamSearch, Bid Banana) и число мелких фирм в районе Чикаго не проверялись.",
+   "unknown_en": "Prices of bid-digest subscriptions and number of Chicago-area small firms not checked.",
+   "sources": [
+    "https://aijourn.com/?p=563794",
+    "https://fiverr.com/russo_01/write-government-contract-bid-proposal-rfp-response-rfq-pricing-grant-writing",
+    "https://www.fiverr.com/lucy_evans_/create-a-professional-and-winning-rfp-rfq-or-bid-proposal",
+    "https://www.fiverr.com/vakas717",
+    "https://app.govly.com/public/signals/199897",
+    "https://samsearch.co/gov-explore/contract-categories/small-local-business-enterprise",
+    "https://thebidlab.com/learning-center/why-your-local-agency-rfps-matter/"
+   ]
   }
  ]
 }
