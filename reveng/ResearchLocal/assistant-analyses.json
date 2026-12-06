@@ -550,6 +550,37 @@
     "https://samsearch.co/gov-explore/contract-categories/small-local-business-enterprise",
     "https://thebidlab.com/learning-center/why-your-local-agency-rfps-matter/"
    ]
+  },
+  {
+   "id": "rv_a_tax_appeals",
+   "made": "2026-12-06",
+   "title": "Оспаривание налога на недвижимость в округе Кук",
+   "title_en": "Cook County property tax appeals",
+   "lines": [
+    "Как зарабатывают: фирмы берут долю от сэкономленного налога за первый год, обычно 25–40%, у некоторых до 50%. Если клиенту ничего не снизили, он не платит.",
+    "Ограничение: в Совете по пересмотру (Board of Review) чужого владельца может представлять только адвокат, консультантам запрещено. В офисе оценщика (Assessor) можно подать от имени клиента как зарегистрированный представитель, со своим кодом и формой доверенности.",
+    "Рынок забит: большие фирмы (O'Connor — больше 100 тыс. клиентов в 40 штатах), десятки адвокатских контор в Чикаго, плюс дешёвые сервисы «сделай сам» за $49, которые готовят выборку похожих домов и инструкцию.",
+    "Для нас: как отдельный бизнес — слабо, места нет и в главной инстанции нужен адвокат. Но пригодится для флипов: на купленный дом можно самому подать апелляцию бесплатно и снизить налог на время владения.",
+    "Итог: в колоду как «слабо», с пометкой «полезно для флипов»."
+   ],
+   "lines_en": [
+    "Firms take a share of first-year savings, usually 25-40%, some up to 50%; nothing if no reduction.",
+    "At the Board of Review only attorneys may represent others; consultants may not. At the Assessor, a registered tax representative with a code and authorization form can file.",
+    "Crowded: O'Connor (100k+ clients, 40 states), dozens of Chicago law firms, $49 DIY services with comps and instructions.",
+    "As a business: weak — no room, and the main stage needs an attorney. Useful for flips: appeal taxes on owned houses for free.",
+    "Verdict: weak, flagged 'useful for flips'."
+   ],
+   "unknown": "Сколько стоит регистрация «налогового представителя» у оценщика и есть ли для неё требования — не проверено.",
+   "unknown_en": "Cost/requirements of registering as an Assessor tax representative not checked.",
+   "sources": [
+    "https://taxrival.pages.dev/blog/diy-vs-hiring-property-tax-appeal-firm",
+    "https://www.appealdesk.com/compare/best-illinois-property-tax-appeal-services",
+    "https://cutmytaxes.com/illinois/cook-county-property-tax-reduction",
+    "https://cookcountyboardofreview.com/board-review-official-rules",
+    "https://www.cookcountyboardofreview.com/how-present-case",
+    "https://prodassets.cookcountyassessor.com/s3fs-public/form_documents/Online_appeals_guide_090321_st.pdf",
+    "https://www.axios.com/local/chicago/2023/05/24/cook-county-property-tax-appeal-lawyers"
+   ]
   }
  ]
 }
