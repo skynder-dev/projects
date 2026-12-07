@@ -581,6 +581,37 @@
     "https://prodassets.cookcountyassessor.com/s3fs-public/form_documents/Online_appeals_guide_090321_st.pdf",
     "https://www.axios.com/local/chicago/2023/05/24/cook-county-property-tax-appeal-lawyers"
    ]
+  },
+  {
+   "id": "rv_a_gov_surplus",
+   "made": "2026-12-07",
+   "title": "Перепродажа госимущества с аукционов (грузовики, техника)",
+   "title_en": "Reselling government surplus (trucks, equipment)",
+   "lines": [
+    "Суть: города, округа, школы и дорожные службы продают списанное на аукционах GovDeals, Municibid, GSA Auctions: пикапы, самосвалы, снегоуборщики, полицейские машины, инструмент, даже дома и участки.",
+    "Цены: машины с дорожных служб часто уходят на 50–60% ниже частной цены по Kelley Blue Book; списанный полицейский седан — примерно $2 800–4 200.",
+    "Сверху платишь: сбор покупателя на GovDeals обычно до 12,5% (бывает 5–10%), плюс налог, доставка и своё время. Без этого вся разница съедается.",
+    "Риски: покупаешь как есть, без гарантии; грузовики с моторными часами и ржавой рамой. В одном рассказе покупатель продал грузовик на запчасти и потерял $1 200.",
+    "Для нас: сильная сторона владельца — грузовики и техника (7 лет своей траковой компании), плюс возможная работа в трак шопе. Пикапы и рабочие грузовики держат цену лучше всего (по отчёту GovDeals за 2026). Начать можно с одной машины рядом с Авророй и проверить разницу."
+   ],
+   "lines_en": [
+    "Cities, counties, schools and DOTs sell surplus on GovDeals, Municibid, GSA Auctions: pickups, dump trucks, snowplows, police cars, tools, even real estate.",
+    "DOT sedans and pickups often sell 50-60% under Kelley Blue Book private-party value; a retired police sedan ~$2,800-4,200.",
+    "Add buyer's premium (up to 12.5% on GovDeals, often 5-10%), tax, transport, time.",
+    "Risks: as-is, no warranty; engine hours and frame rust. One buyer parted out a truck and lost $1,200.",
+    "Owner's edge: trucks and equipment (7 years running a trucking company), maybe a truck shop job. Trucks/SUVs hold value best (GovDeals 2026 report). Start with one vehicle near Aurora."
+   ],
+   "unknown": "Реальные цены продаж по Иллинойсу (что ушло и за сколько) и условия перепродажи у конкретных ведомств не проверялись.",
+   "unknown_en": "Actual Illinois sold prices and agency-specific resale terms not checked.",
+   "sources": [
+    "https://closo.co/blogs/inventory-liquidation/govdeals-liquidation",
+    "https://closo.co/blogs/inventory-liquidation/public-surplus-auction",
+    "https://files.sourcewell.org/public/Shared Documents/Solicitations/012821-10350/012821-GDI/Additional Documents/012821-GDI - Pricing Information.pdf",
+    "https://closo.co/blogs/casestudies/govdeals-nc-guide-how-i-bought-a-police-cruiser-for-3-500",
+    "https://liquidityservices.com/hubfs/Fleet%20Remarketing%20%26%20Surplus%20Assets%20Market%20Trend%20Report-2026.pdf?hsLang=en",
+    "https://thehustle.co/inside-the-wild-world-of-government-auctions",
+    "https://www.sidehustlenation.com/reselling-liquidation/"
+   ]
   }
  ]
 }
