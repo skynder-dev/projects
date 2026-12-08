@@ -612,6 +612,37 @@
     "https://thehustle.co/inside-the-wild-world-of-government-auctions",
     "https://www.sidehustlenation.com/reselling-liquidation/"
    ]
+  },
+  {
+   "id": "rv_a_tax_lien_sales",
+   "made": "2026-12-08",
+   "title": "Покупка налоговых долгов на окружных торгах (Иллинойс)",
+   "title_en": "Buying delinquent property taxes at county tax sales (Illinois)",
+   "lines": [
+    "Как устроено: раз в год округ продаёт неуплаченные налоги на недвижимость. Покупаешь не дом, а право на долг: платишь налог за владельца, он возвращает сумму плюс процент. Если не выкупит за срок — можно добиваться права собственности через суд.",
+    "Процент: торги начинаются с 18% и идут вниз, выигрывает тот, кто согласен на меньший. Крупные покупатели сбивают ставку очень низко — в примере округа Мэдисон долг ушёл под 2%.",
+    "Вход дешёвый: регистрация в округе Кейн — залог $500 (засчитывается в покупку), список долгов ~$100. Округа рядом: Кейн, Кендалл, Лейк, Мак-Генри, Уилл.",
+    "Сроки: торги 2026 уже прошли (Кейн — 26 октября, Лейк — 13 ноября). Следующие — осенью 2027, регистрация с сентября.",
+    "Для нас: как вклад под процент — слабо, профи сбивают ставку. Интереснее для флипов «мусорные» торги (scavenger sale) — долги за 3+ года, которые никто не купил: там путь к дому дешевле. Нужен юрист по налоговым актам."
+   ],
+   "lines_en": [
+    "Counties sell unpaid property taxes yearly; buyer pays the tax and gets repaid with penalty, or can pursue a tax deed if not redeemed.",
+    "Bidding starts at 18% and goes down; pros bid very low (example: 2% in Madison County).",
+    "Cheap entry: Kane County $500 deposit (applied to purchases), tax list ~$100. Nearby: Kane, Kendall, Lake, McHenry, Will.",
+    "2026 sales are over (Kane Oct 26, Lake Nov 13). Next in fall 2027, registration from September.",
+    "As an interest investment: weak. Scavenger sales (3+ years delinquent, unsold) are more interesting for flips; needs a tax deed attorney."
+   ],
+   "unknown": "Средние выигрышные ставки по округам рядом с Авророй и график «мусорных» торгов в Кейне и Куке не проверялись.",
+   "unknown_en": "Average winning rates near Aurora and scavenger sale schedules for Kane/Cook not checked.",
+   "sources": [
+    "https://madisoncountyil.gov/treasurer/tax_sale.php",
+    "https://fultoncountyil.gov/?p=1851",
+    "https://treasurer.kanecountyil.gov/Pages/Tax-Sale-Information.aspx",
+    "https://treasurer.kanecountyil.gov/Documents/Tax%20Sale%20Buyer%20Application%20Packet.pdf",
+    "https://www.lakecountyil.gov/DocumentCenter/View/43060/2020-Tax-buyer-registration-packet-Tax-Sale-Packet",
+    "https://www.nolo.com/legal-encyclopedia/what-happens-if-i-dont-pay-property-taxes-illinois.html",
+    "https://www.npr.org/local/309/2019/05/03/719971654/cook-county-makes-millions-by-selling-property-tax-debt-but-at-what-cost"
+   ]
   }
  ]
 }
