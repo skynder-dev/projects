@@ -643,6 +643,37 @@
     "https://www.nolo.com/legal-encyclopedia/what-happens-if-i-dont-pay-property-taxes-illinois.html",
     "https://www.npr.org/local/309/2019/05/03/719971654/cook-county-makes-millions-by-selling-property-tax-debt-but-at-what-cost"
    ]
+  },
+  {
+   "id": "rv_a_midterm_rentals",
+   "made": "2026-12-09",
+   "title": "Сдача меблированного жилья на месяцы (медсёстры, командировочные)",
+   "title_en": "Furnished mid-term rentals (travel nurses, business travelers)",
+   "lines": [
+    "Суть: меблированная квартира или дом на срок от 30 дней до года. Снимают медсёстры по контрактам (обычно 13 недель), командировочные, переезжающие семьи. Средняя бронь на Furnished Finder — 102 дня.",
+    "Деньги: такая аренда приносит в 1,5–2 раза больше обычной долгосрочной (посуточная — в 2–3 раза, но с постоянной сменой жильцов и местными запретами).",
+    "Расходы площадки: Furnished Finder — $199 в год за объявление, без комиссии с брони. Airbnb с 15 сентября 2026 берёт с большинства хозяев в США 15,5% с каждой брони.",
+    "Рядом с владельцем спрос есть: на Furnished Finder уже сдают студию в Нейпервилле у больницы Edward и дом у станции Metra в Авроре; в Авроре есть дом студий именно для медсестёр.",
+    "Для нас: запасной выход для флипа — если дом не продаётся быстро, обставить и сдать на месяцы вместо простоя. Нужно проверить местный спрос (у Furnished Finder есть бесплатная статистика по городам) и правила Авроры."
+   ],
+   "lines_en": [
+    "Furnished rentals of 30 days to a year for travel nurses (usually 13-week contracts), business travelers, relocating families. Average Furnished Finder stay: 102 days.",
+    "Earns 1.5-2x traditional rent (short-term 2-3x, with turnover and local rules).",
+    "Furnished Finder: $199/year flat, no commission. Airbnb since Sep 15, 2026: 15.5% per booking for most US hosts.",
+    "Local supply exists: Naperville studio near Edward Hospital, Aurora house near Metra, Aurora studio building for nurses.",
+    "For us: a fallback for flips — furnish and rent monthly instead of sitting empty. Check local demand (Furnished Finder free city stats) and Aurora rules."
+   ],
+   "unknown": "Реальная месячная цена и заполняемость в Авроре/Нейпервилле не проверены; правила Авроры для аренды до 30 дней — тоже.",
+   "unknown_en": "Actual monthly rates and occupancy in Aurora/Naperville and Aurora rental rules not checked.",
+   "sources": [
+    "https://www.furnishedfinder.com/blog/Mid-Term-Rentals-Everything-you-need-to-know",
+    "https://www.tenantcloud.com/blog/rent-to-traveling-nurses",
+    "https://support.furnishedfinder.com/hc/en-us/articles/52182180570907-How-is-Furnished-Finder-different-from-Airbnb",
+    "https://www.hostfully.com/nl/blog/furnished-finder-kosten-wat-hosts-betalen-in-2026-en-of-het-de-moeite-waard-is/",
+    "https://www.furnishedfinder.com/property/980906_1",
+    "https://www.furnishedfinder.com/property/1026373_1",
+    "https://www.zillow.com/b/1120-sheffer-rd-aurora-il-9Hzstg"
+   ]
   }
  ]
 }
