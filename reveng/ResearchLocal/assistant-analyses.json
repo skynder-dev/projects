@@ -674,6 +674,37 @@
     "https://www.furnishedfinder.com/property/1026373_1",
     "https://www.zillow.com/b/1120-sheffer-rd-aurora-il-9Hzstg"
    ]
+  },
+  {
+   "id": "rv_a_uscis_translation",
+   "made": "2026-12-10",
+   "title": "Заверенные переводы документов для иммиграции (румынский, русский → английский)",
+   "title_en": "Certified document translations for US immigration (Romanian, Russian → English)",
+   "lines": [
+    "Суть: для иммиграционных дел (USCIS) все документы не на английском нужно подать с полным переводом и подписанным заявлением переводчика, что перевод полный и точный и он владеет обоими языками. Свидетельства о рождении, браке, справки, дипломы.",
+    "Лицензия не нужна: по правилу 8 CFR 103.2(b)(3) не требуются ни нотариус, ни агентство, ни госразрешение, ни членство в ATA. Переводить может любой, кто знает оба языка. Машинный перевод сам по себе не годится — подписать должен человек.",
+    "Цены: онлайн-агентства берут за страницу (~250 слов): румынский → английский от ~$32, на ProZ для USCIS $40–75 за страницу в зависимости от языка (русский — ~$66). Мелкие исполнители — $23–28 за страницу.",
+    "Конкуренция: крупные онлайн-сервисы (MotaWord, Translayte, ProZ) с доставкой за 12–24 часа, и MotaWord прямо пишет «Переезжаете из Румынии или Молдовы?».",
+    "Для нас: дёшево начать — черновик делает программа, человек проверяет и подписывает. Своя клиентура — молдавская, румынская и русскоязычная община Чикаго, юристы по иммиграции. Подходит, если владелец свободно пишет на этих языках; на большой доход не тянет, но деньги быстрые."
+   ],
+   "lines_en": [
+    "USCIS requires a full English translation plus a signed translator statement of completeness, accuracy and competence for every non-English document.",
+    "No license: 8 CFR 103.2(b)(3) requires no notary, agency, government license or ATA membership. Anyone fluent in both languages may certify; machine output alone does not qualify.",
+    "Prices per ~250-word page: Romanian→English from ~$32 online; ProZ USCIS $40-75 by pair (Russian ~$66); small sellers $23-28.",
+    "Competition: MotaWord, Translayte, ProZ with 12-24h delivery; MotaWord targets Romania/Moldova movers.",
+    "For us: cheap start (software draft, human review/sign). Clients: Moldovan, Romanian and Russian-speaking Chicago community, immigration lawyers. Fits if the owner writes these languages fluently; small but quick money."
+   ],
+   "unknown": "Объём заказов от общины в Чикаго и сколько платят юристы по иммиграции за пакет переводов — не проверялось.",
+   "unknown_en": "Chicago community order volume and immigration-lawyer rates not checked.",
+   "sources": [
+    "https://www.visaverge.com/guides/uscis-certified-translation-rules-template-mistakes/",
+    "https://www.rapidtranslate.org/resources/who-can-translate-documents-for-uscis",
+    "https://citizenpath.com/faq/certified-translation/",
+    "https://www.proz.com/certified/uscis",
+    "https://translayte.com/pl/jezyki/romanian",
+    "https://clutch.co/profile/ajasix-consulting/translation-package",
+    "https://3h.motaword.com/languages/certified-romanian-translation"
+   ]
   }
  ]
 }
