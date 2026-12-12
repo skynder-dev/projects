@@ -736,6 +736,37 @@
     "https://sidequesthustle.pages.dev/guides/snow-removal-guide-2026",
     "https://www.crestmontcapital.com/blog/snow-removal-statistics-2026"
    ]
+  },
+  {
+   "id": "rv_a_section8_rentals",
+   "made": "2026-12-12",
+   "title": "Сдача жилья по программе жилищных ваучеров (Section 8) в Авроре",
+   "title_en": "Renting to Housing Choice Voucher (Section 8) tenants in Aurora",
+   "lines": [
+    "Суть: семья с ваучером платит часть аренды сама, остальное жилищное управление переводит хозяину напрямую каждый месяц. В Авроре ваучер в среднем покрывает ~$900 в месяц, жилец добавляет ~$400.",
+    "Потолки по Авроре (справедливая рыночная аренда): 2 спальни $1 714, 3 спальни $2 182, 4 спальни $2 583. Это близко к обычным ценам аренды в городе (дома на 3 спальни сдаются за $1 855–2 400).",
+    "Спрос есть: управление Авроры держит 1 441 ваучер, список ожидания закрыт с 2021 года — желающих больше, чем жилья.",
+    "Минусы: инспекция перед заселением (в Иллинойсе обязательны датчики дыма и угарного газа), задержки первой оплаты и бумаги; часть хозяев жалуется на порчу жилья и долгие выселения. Цену выше потолка не поставишь.",
+    "Для нас: вариант «купить, отремонтировать и держать» вместо продажи. После ремонта под флип дом обычно проходит инспекцию с первого раза. Нужно посчитать по конкретному дому: платёж по кредиту против ~$2 182 за 3 спальни."
+   ],
+   "lines_en": [
+    "Voucher tenant pays part, housing authority pays the rest monthly. In Aurora the voucher averages ~$900/mo, tenant ~$400.",
+    "Aurora Fair Market Rents: 2BR $1,714, 3BR $2,182, 4BR $2,583 — close to market (3BR houses list $1,855-2,400).",
+    "Demand: Aurora Housing Authority manages 1,441 vouchers; waiting list closed since 2021.",
+    "Cons: move-in inspection (Illinois requires smoke and CO detectors), first-payment delays, paperwork; some landlords report damage and long evictions; rent capped.",
+    "For us: buy-rehab-hold alternative to selling a flip; rehabbed houses tend to pass inspection. Compare mortgage vs ~$2,182 for a 3BR."
+   ],
+   "unknown": "Точные платёжные стандарты Аврорского управления на 2026 год (они могут быть 90–110% от справедливой аренды) и сроки инспекций — не проверены на их сайте.",
+   "unknown_en": "Exact 2026 Aurora Housing Authority payment standards and inspection wait times not verified on its site.",
+   "sources": [
+    "https://lms.affordablehousingonline.com/housing-search/Illinois/Aurora?page=1",
+    "https://affordablehousingonline.com/housing-authority/Illinois/Aurora-Housing-Authority/IL090?page=4",
+    "https://affordablehousingonline.com/housing-waiting-lists/Section-8-Voucher/Aurora-Illinois/110697",
+    "https://affordablehousingonline.com/housing-search/Illinois/Aurora",
+    "https://www.biggerpockets.com/posts/7275261",
+    "https://innago.com/the-advantages-and-risks-of-becoming-a-section-8-landlord/",
+    "https://www.biggerpockets.com/posts/7240396"
+   ]
   }
  ]
 }
