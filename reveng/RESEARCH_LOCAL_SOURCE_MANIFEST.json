@@ -410,8 +410,8 @@
     },
     {
       "path": "reveng/ResearchLocal/assistant-analyses.json",
-      "bytes": 86038,
-      "sha256": "1cb3871a24996a57d4bd46d932edc1c0067dae242e6e5da3788b7b608f83b3fc",
+      "bytes": 89725,
+      "sha256": "2c39b2bde13e7902864b74292fb6b907510a975c7373b0a18a933b59099af1b9",
       "change": "new_assistant_analyses_2026-11-03"
     },
     {

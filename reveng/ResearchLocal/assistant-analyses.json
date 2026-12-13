@@ -767,6 +767,37 @@
     "https://innago.com/the-advantages-and-risks-of-becoming-a-section-8-landlord/",
     "https://www.biggerpockets.com/posts/7240396"
    ]
+  },
+  {
+   "id": "rv_a_buy_online_business",
+   "made": "2026-12-13",
+   "title": "Покупка готового интернет-бизнеса до $200 тыс. (сайт, магазин, мелкая программа)",
+   "title_en": "Buying an existing online business under $200k (site, store, micro-software)",
+   "lines": [
+    "Суть: вместо точки, где хозяин работает сам, купить готовый интернет-бизнес с прибылью — его можно вести удалённо, а работу отдать исполнителям за пределами США.",
+    "Цены: в 2026 продавцы просят в среднем 3 годовые прибыли, а реально продают за ~2–3. На Flippa бизнесы на $100–250 тыс. уходят в среднем за 2,1 годовой прибыли; интернет-магазины в первой половине 2026 — за 1,55.",
+    "Рассрочка: разрыв между ожиданием продавца и деньгами покупателя всё чаще закрывают рассрочкой от продавца, выплатой «по результату» и удержанием части цены.",
+    "Где искать: Flippa (много мелкого, комиссия платит продавец), Empire Flippers (проверяют бизнесы, сделки от ~$100 тыс.), Acquire.com (только программы-подписки), Microns (до $100 тыс.), TrustMRR.",
+    "Главный риск: на рынке десятки тысяч объявлений, многие с завышенной прибылью. Для бизнеса с прибылью до $500 тыс. в год первым делом проверяют, не держится ли всё на прежнем хозяине. Для нас: подходит под условие «масштабируется и делегируется»; на двоих с Сергеем при $200 тыс. это бизнес с прибылью ~$70–100 тыс. в год."
+   ],
+   "lines_en": [
+    "Instead of an owner-operated shop, buy a profitable online business run remotely with offshore contractors.",
+    "2026 asks median 3.0x annual earnings; closings ~2-3x. Flippa $100-250k deals average 2.1x profit; ecommerce H1 2026 1.55x.",
+    "Gap is bridged with seller financing, earn-outs and holdbacks.",
+    "Where: Flippa, Empire Flippers (vetted, ~$100k+), Acquire.com (SaaS), Microns (<$100k), TrustMRR.",
+    "Risk: tens of thousands of listings, inflated claims; under $500k earnings check owner dependence first. Fits 'scalable and delegable'; $200k buys ~$70-100k/yr profit."
+   ],
+   "unknown": "Сколько сделок на этих площадках реально идут с рассрочкой от продавца и на каких условиях — не проверялось.",
+   "unknown_en": "Share of deals with seller financing and typical terms not checked.",
+   "sources": [
+    "https://ecommercefastlane.com/online-business-valuation-multiples-evidence-gap/",
+    "https://flippa.com/blog/?p=58761",
+    "https://flippa.com/blog/ecommerce-valuation-multiples-h1-2026-data/",
+    "https://empireflippers.com/switching-to-annual-multiples/",
+    "https://www.indiehackers.com/post/selling-a-saas-business-under-10m-in-2026-19d8aa2448",
+    "https://dev.to/jason_01kk/acquirecom-review-2026-honest-analysis-best-alternatives-for-saas-founders-kno",
+    "https://www.bizbuysell.com/learning-center/valuation-benchmarks/websites-ecommerce/"
+   ]
   }
  ]
 }
