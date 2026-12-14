@@ -798,6 +798,64 @@
     "https://dev.to/jason_01kk/acquirecom-review-2026-honest-analysis-best-alternatives-for-saas-founders-kno",
     "https://www.bizbuysell.com/learning-center/valuation-benchmarks/websites-ecommerce/"
    ]
+  },
+  {
+   "id": "rv_a_pay_per_call",
+   "made": "2026-12-14",
+   "title": "Продажа звонков (pay-per-call): долги по кредиткам, налоговые долги, страховки",
+   "title_en": "Pay-per-call: credit card debt, tax debt, insurance",
+   "lines": [
+    "Суть: ролик или реклама ведёт человека на номер сети; сеть сама принимает звонок и платит за подходящий (обычно разговор дольше 90 с, в часы покупателя).",
+    "Выплаты: MarketCall — долги $50–58, испанский долг $50, медстраховка до 65 лет $55, похоронная страховка $36; налоговый долг — $110 за проверенный перевод (прайс LOOP Marketers, цена для покупателей). MarketCall платит раз в неделю, минимум $100.",
+    "Экономика по цифрам MarketCall: купить рекламу и перепродать звонки — в среднем около нуля (от −60% до +117% на вложенное). Деньги дают свои агенты, которые отсеивают и переводят дороже, или своя продажа полисов (лицензия Иллинойса ~$583 + курс 40 ч).",
+    "Площадки: TikTok запрещает ролики про долги и финансы, за которые платит третья сторона; YouTube — только если покупатель сертифицирован Google; остаются Facebook и Instagram. Испаноязычные звонки: реклама вдвое дешевле, конкурентов меньше.",
+    "Симуляция без бюджета (бесплатные мультфильмы MedEng, 88 дней): середина ~$400, в трети прогонов ноль. С бюджетом и своими агентами потолок выше нарезки. Полный разбор: https://claude.ai/artifact/W2GuqGbPBDecS6Qa64rFfi"
+   ],
+   "lines_en": [
+    "Video/ad drives callers to a network number; network pays per qualified call (usually 90s+, buyer hours).",
+    "Payouts: MarketCall debt $50-58, Spanish debt $50, U65 health $55, final expense $36; tax debt $110 per verified transfer (LOOP buyer price). Weekly, $100 minimum.",
+    "Per MarketCall's own funnel, buying ads and reselling calls is ~break-even (-60% to +117%). Profit comes from own agents screening/transferring higher, or own policy sales with an Illinois license.",
+    "TikTok bans paid third-party finance/debt content; YouTube needs a Google-certified buyer; Facebook/Instagram remain. Spanish traffic ~half the CPM.",
+    "Zero-budget sim (free cartoons, 88 days): median ~$400, a third of runs zero. With budget + own agents the ceiling beats clipping."
+   ],
+   "unknown": "Сколько звонков дают бесплатные ролики; одобрит ли MarketCall новичка и какие предложения разрешают бесплатный трафик из соцсетей — видно только после регистрации.",
+   "unknown_en": "Organic call volume; newcomer approval and which offers allow organic social traffic — visible only after signup.",
+   "sources": [
+    "https://www.marketcall.com/blog/debtsettlementcaseandinsights",
+    "https://help.marketcall.com/en/article/debt-settlement-case-study-2024-ls05jl",
+    "https://offervault.com/offer/a7e72e4bc7a427cf28869bc516eac043/final-expense-or-inbounds-or-120-sec-or-pre-launch",
+    "https://www.tiktok.com/legal/bc-policy",
+    "https://support.google.com/adspolicy/answer/15189135",
+    "https://www.postaffiliatepro.com/affiliate-program-directory/marketcall-affiliate-program"
+   ]
+  },
+  {
+   "id": "rv_a_temu_affiliate",
+   "made": "2026-12-14",
+   "title": "Партнёрка Temu: $12 за установку приложения новым пользователем",
+   "title_en": "Temu affiliate: $12 per new-user app install",
+   "lines": [
+    "Суть: ссылка Temu в профиле или под роликом; платят $12 за нового пользователя, который поставил приложение и сделал первый заказ, плюс до 30% с его заказов (официальная страница Temu для США).",
+    "Подписчики не нужны — можно с нового аккаунта. Обычные товары, не финансы: разрешено на всех площадках, включая TikTok.",
+    "Перед выводом денег Temu проверяет трафик; выплаты раз в месяц (минимум ~$20 — по сторонним обзорам, официально не проверено).",
+    "Симуляция (ролики MedEng, 3 в день на 3 площадки, 88 дней, новые аккаунты): середина ~$890, шанс $1 000+ — 44%. Второе место после нарезки.",
+    "Для нас: подходит к мультфильмам MedEng и к игровому каналу; без вложений."
+   ],
+   "lines_en": [
+    "Temu link in bio/under videos; $12 per new user who installs the app and orders, plus up to 30% of their orders (official US page).",
+    "No followers needed; ordinary goods, allowed on all platforms incl. TikTok.",
+    "Traffic verification before payout; monthly payouts (~$20 minimum per third-party reviews, unverified).",
+    "Sim (MedEng videos, 3/day x 3 platforms, 88 days, new accounts): median ~$890, 44% chance of $1,000+. Second after clipping.",
+    "Fits MedEng cartoons and the gaming channel; zero cost."
+   ],
+   "unknown": "Какая доля зрителей ставит приложение по ссылке — данных нет, в симуляции допущение 5–20% от нажавших.",
+   "unknown_en": "Install rate from link clicks unknown; sim assumes 5-20%.",
+   "sources": [
+    "https://www.temu.com/affiliate_recruit.html",
+    "https://www.temu.com/ae/affiliate_question.html",
+    "https://www.temu.com/affiliate_policy.html",
+    "https://uppromote.com/affiliate-directory/temu/"
+   ]
   }
  ]
 }
