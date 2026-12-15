@@ -856,6 +856,37 @@
     "https://www.temu.com/affiliate_policy.html",
     "https://uppromote.com/affiliate-directory/temu/"
    ]
+  },
+  {
+   "id": "rv_a_home_service_calls",
+   "made": "2026-12-15",
+   "title": "Звонки на местные услуги под Авророй: залив, гаражные ворота, клининг, отопление",
+   "title_en": "Local home-service calls near Aurora: water damage, garage doors, cleaning, HVAC",
+   "lines": [
+    "Суть: свой номер в Ringba, звонки от людей из нашего района идут сети или местному мастеру; платят за звонок или за записанный заказ, запись звонка — доказательство.",
+    "Выплаты сетей (Lead Smart, медиана по ZIP, 20.10.2026): биологическая уборка $224.50, залив водой $204 (до $507), пожар $199, сайдинг $120, гаражные ворота $81.50, плесень $66, вредители $42.50, кровля $42, отопление $36.75, сантехника $33.08, электрика $24.50. Клининг $15–35 (CallScaler).",
+    "Расчёт на $1 000 рекламы в Facebook (допущение: звонок как заявка $34–46): перепродажа сети в плюсе только у залива (+185%) и гаражных ворот (+14%); 10% с чека мастера — только при чеке от ~$1 000 (залив $3 250, ремонт отопления $1 205). Мелкие чеки окупаются только у своей компании.",
+    "Лицензии в Иллинойсе: штат лицензирует только кровлю и сантехнику; клининг, мастер на все руки, вывоз мусора, залив — местная регистрация. Путь: звонки сетям → звонки местным мастерам за плату за заказ → своя компания через 4–6 мес.",
+    "Не тестировать на платной рекламе без бюджета: сначала бесплатные ролики; залив и пожар — срочные, их ищут в Google, из ленты их мало. Разбор: https://claude.ai/artifact/Ct7qVZz7F53ft5dY2EQrV8"
+   ],
+   "lines_en": [
+    "Own Ringba number; local calls go to a network or a local contractor; paid per call or per booked job, proven by call recording.",
+    "Network payouts (Lead Smart ZIP medians, Oct 2026): biohazard $224.50, water damage $204 (up to $507), fire $199, siding $120, garage door $81.50, mold $66, pest $42.50, roofing $42, HVAC $36.75, plumbing $33.08, electrical $24.50; cleaning $15-35 (CallScaler).",
+    "Per $1,000 Facebook ads (assumed call cost $34-46): reselling profitable only for water damage (+185%) and garage doors (+14%); 10% revenue share only works on ~$1,000+ tickets. Small tickets pay only for an own company.",
+    "Illinois licenses only roofing and plumbing at state level; others local. Path: sell calls -> local contractors per booked job -> own company in 4-6 months.",
+    "Without budget start with free videos; emergencies (water, fire) come from Google search, not feeds."
+   ],
+   "unknown": "Цена звонка под Авророй и выплаты по нашим ZIP (файл Lead Smart открыт — можно посмотреть); доля заказов вне сантехники.",
+   "unknown_en": "Actual call cost near Aurora and payouts for our ZIPs; booking rate outside plumbing.",
+   "sources": [
+    "https://www.leadsmartinc.com/news/press-public-payout-file-pay-per-call-transparency-2026",
+    "https://callscaler.com/marketplace/cleaning-services",
+    "https://callscaler.com/marketplace/plumbing",
+    "https://www.lawnstarter.com/blog/?p=75887",
+    "https://www.housecallpro.com/resources/hvac-industry-trends/",
+    "https://www.housecallpro.com/?p=90630",
+    "https://pipelineon.com/blog/what-are-meta-ads/"
+   ]
   }
  ]
 }
