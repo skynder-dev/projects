@@ -887,6 +887,64 @@
     "https://www.housecallpro.com/?p=90630",
     "https://pipelineon.com/blog/what-are-meta-ads/"
    ]
+  },
+  {
+   "id": "rv_a_fleet_washing",
+   "made": "2026-12-16",
+   "title": "Мойка автопарков по контракту (Чикаголенд): берём договор, моют мобильные мойщики",
+   "title_en": "Contract fleet washing (Chicagoland): we hold the contract, mobile washers do the work",
+   "lines": [
+    "Суть: договор с автопарком (тягачи, бокс-траки, фургоны) под своим брендом, мойка ночью на их площадке, исполнители — мобильные мойщики-подрядчики; один счёт в месяц.",
+    "Цены (прайсы по США, 2026): мойка снаружи по договору — тягач/полуприцеп $40–90, бокс-трак $30–60, фургон $15–35; недельный контракт $35–75 за машину. Рынок США — больше $12 млрд в год.",
+    "Расчёт (допущение, не проверено): 20 машин × раз в неделю × $65 ≈ $67 600 в год; при 20% нам ≈ $13 500 в год с одного автопарка.",
+    "Закон: специальной лицензии на мойку не нашли; агентство по экологии Иллинойса запрещает сливать воду от мобильной мойки в ливнёвку — нужны мойщики со сбором воды. Нужны своя LLC и страховка (общая ответственность для мойки давлением ≈ $75/мес).",
+    "Плюс владельца: 7 лет в траковом бизнесе — знает, кто решает в автопарках. Продаётся письмом и прайсом, без звонков. Разбор: https://claude.ai/artifact/SP9BMRQETwYVuMfnHwQEoe"
+   ],
+   "lines_en": [
+    "Contract with a fleet under our brand; overnight on-site washes by mobile subcontractors; one monthly invoice.",
+    "Prices (US price lists, 2026): recurring exterior wash — semi/trailer $40–90, box truck $30–60, van $15–35; weekly contract $35–75 per vehicle. US market over $12B/yr.",
+    "Estimate (assumption): 20 trucks × weekly × $65 ≈ $67.6k/yr; 20% to us ≈ $13.5k/yr per fleet.",
+    "Law: no special washing license found; Illinois EPA bars mobile wash water from storm drains — washers must reclaim water. Needs own LLC and insurance (GL for pressure washing ≈ $75/mo).",
+    "Owner's edge: 7 years in trucking. Sold by email and price sheet, no calls."
+   ],
+   "unknown": "Цены мойки именно в Чикаголенде; как мойщики работают зимой в мороз; разрешено ли сливать в канализацию через МWRD.",
+   "unknown_en": "Actual Chicagoland wash prices; winter operations in freezing weather; whether sanitary-sewer discharge via MWRD is allowed.",
+   "sources": [
+    "https://myquoteiq.com/?p=24393",
+    "https://lss-pressure-washing-greenville-sc.pages.dev/pricing/fleet-washing.html",
+    "https://www.zenbusiness.com/start-a-business/cleaning/fleet-cleaning/",
+    "https://archive.org/download/mobilepowerwashi00illi/mobilepowerwashi00illi.pdf",
+    "https://www.techinsurance.com/cleaning-insurance/cost"
+   ]
+  },
+  {
+   "id": "rv_a_gov_janitorial",
+   "made": "2026-12-16",
+   "title": "Госзаказы на уборку и газоны (Чикаго, Вегас): выигрываем тендер, работу отдаём подрядчику",
+   "title_en": "Government janitorial and grounds contracts (Chicago, Las Vegas): win the bid, subcontract the work",
+   "lines": [
+    "Суть: регистрация в системах закупок (SAM.gov, BidBuy Иллинойса, NGEM округа Кларк, NevadaEPro — бесплатно), подача на уборку зданий и уход за газонами, выполнение через подрядчика.",
+    "Примеры открытых конкурсов: федеральные здания в Чикаго (Kluczynski, Metcalfe — часто только для фирм 8(a)); 5-летние контракты штата Иллинойс на уборку зданий в Чикаго и West Chicago (часть — для малого бизнеса); годовые контракты округа Кларк на уборку и газоны.",
+    "Правило субподряда (федеральное): для контрактов малого бизнеса до $250 000 ограничение не действует; выше — не больше 50% денег субподрядчикам, которые сами не малый бизнес того же статуса.",
+    "Плюс владельца: опыт работы в госуправлении и с госгарантиями; всё письменно, без звонков. Риски: низкие цены, обязательные ставки зарплаты на федеральных контрактах, часть контрактов уходит «State Use» поставщикам.",
+    "Разбор: https://claude.ai/artifact/SP9BMRQETwYVuMfnHwQEoe"
+   ],
+   "lines_en": [
+    "Register in procurement systems (SAM.gov, Illinois BidBuy, Clark County NGEM, NevadaEPro — free), bid on janitorial and grounds work, perform via subcontractor.",
+    "Examples: Chicago federal buildings (Kluczynski, Metcalfe — often 8(a)); 5-year Illinois CMS janitorial contracts in Chicago and West Chicago (some small-business set-aside); Clark County annual janitorial and landscape contracts.",
+    "Federal subcontracting rule: small-business set-asides up to $250k have no limitation; above that, max 50% paid to non-similarly-situated subs.",
+    "Owner's edge: public administration background; all written, no calls. Risks: thin prices, Service Contract Act wages, some awards go to State Use vendors."
+   ],
+   "unknown": "Цены выигравших заявок по уборке в Чикаго и Вегасе; ставки Service Contract Act для уборщиков в Чикаго; требования к опыту в конкретных тендерах.",
+   "unknown_en": "Winning bid prices for janitorial in Chicago and Las Vegas; SCA wage rates for janitors in Chicago; experience requirements in specific bids.",
+   "sources": [
+    "https://www.sba.gov/?p=5322",
+    "https://sam.gov/opp/3a659ef0ca7543a1b3a0e49d19d10630/view",
+    "https://app.govly.com/public/opportunities/16886009",
+    "https://www.clarkcountynv.gov/assets/documents/business/business_opportunities/607820-25-acl.pdf",
+    "https://purchasing.nv.gov/Vendors/Registration",
+    "https://files.clarkcountynv.gov/Doing Business with Clark County.pdf"
+   ]
   }
  ]
 }
