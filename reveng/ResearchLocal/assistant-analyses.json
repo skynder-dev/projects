@@ -898,14 +898,16 @@
     "Цены (прайсы по США, 2026): мойка снаружи по договору — тягач/полуприцеп $40–90, бокс-трак $30–60, фургон $15–35; недельный контракт $35–75 за машину. Рынок США — больше $12 млрд в год.",
     "Расчёт (допущение, не проверено): 20 машин × раз в неделю × $65 ≈ $67 600 в год; при 20% нам ≈ $13 500 в год с одного автопарка.",
     "Закон: специальной лицензии на мойку не нашли; агентство по экологии Иллинойса запрещает сливать воду от мобильной мойки в ливнёвку — нужны мойщики со сбором воды. Нужны своя LLC и страховка (общая ответственность для мойки давлением ≈ $75/мес).",
-    "Плюс владельца: 7 лет в траковом бизнесе — знает, кто решает в автопарках. Продаётся письмом и прайсом, без звонков. Разбор: https://claude.ai/artifact/SP9BMRQETwYVuMfnHwQEoe"
+    "Плюс владельца: 7 лет в траковом бизнесе — знает, кто решает в автопарках. Продаётся письмом и прайсом, без звонков. Разбор: https://claude.ai/artifact/SP9BMRQETwYVuMfnHwQEoe",
+    "Владелец 16.12: вычеркнуто — посредника обходят (мойщик уходит к клиенту напрямую), а своё дело требует трак, трейлер, баки, очистку воды и людей; Blue Beacon моет тягач с сухим прицепом ≈ $81."
    ],
    "lines_en": [
     "Contract with a fleet under our brand; overnight on-site washes by mobile subcontractors; one monthly invoice.",
     "Prices (US price lists, 2026): recurring exterior wash — semi/trailer $40–90, box truck $30–60, van $15–35; weekly contract $35–75 per vehicle. US market over $12B/yr.",
     "Estimate (assumption): 20 trucks × weekly × $65 ≈ $67.6k/yr; 20% to us ≈ $13.5k/yr per fleet.",
     "Law: no special washing license found; Illinois EPA bars mobile wash water from storm drains — washers must reclaim water. Needs own LLC and insurance (GL for pressure washing ≈ $75/mo).",
-    "Owner's edge: 7 years in trucking. Sold by email and price sheet, no calls."
+    "Owner's edge: 7 years in trucking. Sold by email and price sheet, no calls.",
+    "Owner 12/16: rejected — middleman gets bypassed; own operation needs truck, trailer, tanks, water reclaim and staff; Blue Beacon washes tractor+dry van ≈ $81."
    ],
    "unknown": "Цены мойки именно в Чикаголенде; как мойщики работают зимой в мороз; разрешено ли сливать в канализацию через MWRD.",
    "unknown_en": "Actual Chicagoland wash prices; winter operations in freezing weather; whether sanitary-sewer discharge via MWRD is allowed.",
@@ -927,13 +929,15 @@
     "Примеры открытых конкурсов: федеральные здания в Чикаго (Kluczynski, Metcalfe — часто только для фирм 8(a)); 5-летние контракты штата Иллинойс на уборку зданий в Чикаго и West Chicago (часть — для малого бизнеса); годовые контракты округа Кларк на уборку и газоны.",
     "Правило субподряда (федеральное): для контрактов малого бизнеса до $250 000 ограничение не действует; выше — не больше 50% денег субподрядчикам, которые сами не малый бизнес того же статуса.",
     "Плюс владельца: опыт работы в госуправлении и с госгарантиями; всё письменно, без звонков. Риски: низкие цены, обязательные ставки зарплаты на федеральных контрактах, часть контрактов уходит «State Use» поставщикам.",
-    "Разбор: https://claude.ai/artifact/SP9BMRQETwYVuMfnHwQEoe"
+    "Разбор: https://claude.ai/artifact/SP9BMRQETwYVuMfnHwQEoe",
+    "Владелец 16.12: вычеркнуто — конкурсы раз в год, приоритет ветеранам/женщинам/малым группам, требуют своих сотрудников; рекламой тут ничего не сделать. Только для готовой компании."
    ],
    "lines_en": [
     "Register in procurement systems (SAM.gov, Illinois BidBuy, Clark County NGEM, NevadaEPro — free), bid on janitorial and grounds work, perform via subcontractor.",
     "Examples: Chicago federal buildings (Kluczynski, Metcalfe — often 8(a)); 5-year Illinois CMS janitorial contracts in Chicago and West Chicago (some small-business set-aside); Clark County annual janitorial and landscape contracts.",
     "Federal subcontracting rule: small-business set-asides up to $250k have no limitation; above that, max 50% paid to non-similarly-situated subs.",
-    "Owner's edge: public administration background; all written, no calls. Risks: thin prices, Service Contract Act wages, some awards go to State Use vendors."
+    "Owner's edge: public administration background; all written, no calls. Risks: thin prices, Service Contract Act wages, some awards go to State Use vendors.",
+    "Owner 12/16: rejected — yearly bids, set-aside priorities, staff requirements; ads don't help. Only for an established company."
    ],
    "unknown": "Цены выигравших заявок по уборке в Чикаго и Вегасе; ставки Service Contract Act для уборщиков в Чикаго; требования к опыту в конкретных тендерах.",
    "unknown_en": "Winning bid prices for janitorial in Chicago and Las Vegas; SCA wage rates for janitors in Chicago; experience requirements in specific bids.",
@@ -944,6 +948,35 @@
     "https://www.clarkcountynv.gov/assets/documents/business/business_opportunities/607820-25-acl.pdf",
     "https://purchasing.nv.gov/Vendors/Registration",
     "https://files.clarkcountynv.gov/Doing Business with Clark County.pdf"
+   ]
+  },
+  {
+   "id": "rv_a_thumbtack_affiliate",
+   "made": "2026-12-17",
+   "title": "Партнёрка Thumbtack: ролики про домашние услуги → ссылка → платят за заказ",
+   "title_en": "Thumbtack affiliate: home-service videos → link → paid per booked request",
+   "lines": [
+    "Суть: вместо своих подрядчиков отправляем людей из роликов на Thumbtack по своей ссылке. Клиента и мастера держит Thumbtack, поэтому обойти нас некому — ответ на главный минус посредничества (16.12).",
+    "Программа Thumbtack есть на Impact (активна с 2016). Условия в каталогах расходятся: 24% с первой покупки, «30% Offline Accepted Contact», у FlexOffers — $9 за продажу (там программа закрыта). Реальную выплату видно только после входа в Impact — не проверено.",
+    "Почему может быть выгодно: мастера платят Thumbtack за заявку $10–80+; партнёрке отдают долю с этого. Работает на любые разовые услуги (переезд, уборка, ремонт, мероприятия) по всей стране, не только Чикаго и Вегас.",
+    "Старт без денег и без звонков: аккаунт Impact + ролики «А вы знали…» (Social/MedEng) + ссылка. Перед подачей прочитать правила программы: какие источники трафика разрешены (соцсети, платная реклама, бренд в названии).",
+    "Похожие: Angi своей открытой партнёрки с ценой за заказ не публикует (цены заявок для мастеров $15–85)."
+   ],
+   "lines_en": [
+    "Send viewers to Thumbtack via our link instead of managing contractors; Thumbtack owns customer and pro, so nobody can bypass us.",
+    "Thumbtack program on Impact (active since 2016). Directory terms conflict: 24% first purchase, '30% Offline Accepted Contact', $9/sale on FlexOffers (closed there). Actual payout visible only inside Impact — unverified.",
+    "Pros pay Thumbtack $10–80+ per lead; affiliates get a share. Works for any one-off service nationwide.",
+    "Zero-cost start: Impact account + explainer videos + link. Read allowed traffic sources before applying."
+   ],
+   "unknown": "Точная выплата и за что именно (заявка, принятый контакт, оплата мастера); разрешены ли TikTok/Instagram и платная реклама; одобряют ли новых партнёров без сайта.",
+   "unknown_en": "Exact payout and trigger event; whether TikTok/Instagram and paid ads are allowed; whether new partners without a site get approved.",
+   "sources": [
+    "https://www.affilitizer.com/programs/thumbtack.com",
+    "https://linkclicky.com/affiliate-program/thumbtack/",
+    "https://www.revshare.so/programs/advertiser/thumbtack-6599dbeb",
+    "https://www.flexoffers.com/affiliate-programs/thumbtack-affiliate-program",
+    "https://www.housecallpro.com/learn/angies-list-competitors",
+    "https://www.housecallpro.com/resources/what-is-angis-list-how-angi-works/"
    ]
   }
  ]
