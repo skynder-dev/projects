@@ -978,6 +978,37 @@
     "https://www.housecallpro.com/learn/angies-list-competitors",
     "https://www.housecallpro.com/resources/what-is-angis-list-how-angi-works/"
    ]
+  },
+  {
+   "id": "rv_a_moving_affiliates",
+   "made": "2026-12-21",
+   "title": "Партнёрки переездов: ролик → ссылка → платят за заказ или за заявку",
+   "title_en": "Moving affiliate programs: video → link → paid per booking or lead",
+   "lines": [
+    "Суть: переезд — разовая услуга, клиента держит сама компания, обойти нас некому. Наша работа — ролики «А вы знали…» про переезд и ссылка.",
+    "Выплаты со страниц программ (21.12.2026): BoxStar Movers — 10% с выполненного переезда, до $300 (их средний переезд ≈ $3 000). Lugg (перевозка мебели) — $10 за заказ; платная поисковая реклама запрещена, нужна пометка #ad.",
+    "Из каталогов (не проверено на сайтах компаний): U-Pack — $40 за оплаченную бронь (FlexOffers), TopMoving — $10 за заявку на местный переезд и $15 на дальний (FlexOffers), Bellhop — партнёрка на Impact (7% по LinkClicky) и отдельная программа для риелторов и управляющих.",
+    "Вход: регистрация бесплатная, без лицензий и людей. Где берутся клиенты: только наш трафик (ролики, страницы); переезды и так продают через Moving.com ($12–22 за заявку) и HireAHelper (29% с работы) — спрос есть, но за поисковую рекламу там конкуренция.",
+    "Сколько реально заработать — неизвестно: зависит от просмотров; один переезд BoxStar даёт до $300, что перекрывает сотни заказов Lugg."
+   ],
+   "lines_en": [
+    "Moving is one-off; the company owns the customer, so nobody bypasses us. Our job: explainer videos + link.",
+    "From program pages (Dec 21 2026): BoxStar Movers — 10% of completed move, up to $300 (avg move ≈ $3k). Lugg — $10 per booking; no paid search, must disclose #ad.",
+    "From directories (unverified): U-Pack $40 per paid reservation, TopMoving $10/$15 per local/long-distance lead, Bellhop on Impact (7% per LinkClicky).",
+    "Free sign-up, no licenses or staff; traffic only from our content. Real income unknown."
+   ],
+   "unknown": "Где работает BoxStar (какие города, есть ли Чикаго/Вегас); разрешены ли TikTok/Instagram у BoxStar, U-Pack, TopMoving; одобряют ли без сайта.",
+   "unknown_en": "BoxStar service area (Chicago/Las Vegas?); whether TikTok/Instagram allowed for BoxStar, U-Pack, TopMoving; approval without a website.",
+   "sources": [
+    "https://www.boxstarmovers.com/affiliates",
+    "https://lugg.com/affiliates",
+    "https://lugg.com/help/partner-with-lugg/how-does-the-lugg-affiliate-program-work",
+    "https://www.flexoffers.com/affiliate-programs/upack-affiliate-program",
+    "https://www.flexoffers.com/affiliate-programs/topmoving-affiliate-program/",
+    "https://linkclicky.com/affiliate-program/bellhop/",
+    "https://www.getbellhops.com/playground/c",
+    "https://marketingltb.com/?p=23705"
+   ]
   }
  ]
 }
