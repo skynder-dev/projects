@@ -1039,6 +1039,35 @@
     "https://goloadup.com/las-vegas/debris-removal/",
     "https://www.1800gotjunk.com/en-us/affiliate-program"
    ]
+  },
+  {
+   "id": "rv_a_weak_service_affiliates",
+   "made": "2026-12-23",
+   "title": "Проверено и слабо: партнёрки мелких домашних услуг и гарантий на дом",
+   "title_en": "Checked and weak: small home-service and home-warranty affiliate programs",
+   "lines": [
+    "TaskRabbit (сборка мебели, мелкий ремонт): $3.20 за заказ нового клиента, $1.60 за старого (каталог FlexOffers).",
+    "Puls (крепление телевизоров, ремонт техники): $6 за выполненный заказ, и FlexOffers сейчас эту программу не ведёт.",
+    "Choice Home Warranty (гарантия на дом): $16 за заполненную анкету (FlexOffers), но в другом каталоге программа помечена «закрыта».",
+    "American Home Shield: выплата 0 «до дальнейшего уведомления» (FlexOffers).",
+    "Вывод: за ту же рекламу LoadUp (15% с заказа) и BoxStar (до $300 за переезд) платят в разы больше — эти не брать."
+   ],
+   "lines_en": [
+    "TaskRabbit: $3.20 per new-client booking, $1.60 for existing (FlexOffers directory).",
+    "Puls (TV mounting, appliance repair): $6 per completed request, and FlexOffers no longer runs it.",
+    "Choice Home Warranty: $16 per valid form (FlexOffers), but another directory marks it closed.",
+    "American Home Shield: payout 0 until further notice (FlexOffers).",
+    "Conclusion: LoadUp (15%) and BoxStar (up to $300 per move) pay far more for the same traffic — skip these."
+   ],
+   "unknown": "Все цифры — из каталогов партнёрских сетей, не со страниц самих компаний; могли измениться.",
+   "unknown_en": "All figures are from affiliate-network directories, not the companies' own pages; they may have changed.",
+   "sources": [
+    "https://www.flexoffers.com/affiliate-program-ranking/taskrabbit-north-america-affiliate-program",
+    "https://www.flexoffers.com/affiliate-programs/puls-formerly-cellsavers-affiliate-program/",
+    "https://flexoffers.com/affiliate-programs/choice-home-warranty-affiliate-program",
+    "https://affi.io/m/choice-home-warranty",
+    "https://www.flexoffers.com/affiliate-programs/american-home-shield-affiliate-program"
+   ]
   }
  ]
 }
