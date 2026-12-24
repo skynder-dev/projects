@@ -1068,6 +1068,39 @@
     "https://affi.io/m/choice-home-warranty",
     "https://www.flexoffers.com/affiliate-programs/american-home-shield-affiliate-program"
    ]
+  },
+  {
+   "id": "rv_a_clip_live_dec24",
+   "made": "2026-12-24",
+   "title": "Нарезка сейчас: игровые кампании, где видео дают готовым",
+   "title_en": "Clipping now: gaming campaigns that hand you the footage",
+   "lines": [
+    "Открытая доска Content Rewards, прочитана с ПК 24.12: 22 открытые кампании на первой странице.",
+    "SEGA Stranger Than Heaven, демо-пролог: $2 за 1000 просмотров, в бюджете осталось $20 275 из $22 000; 4 готовых видео для скачивания прямо на странице.",
+    "SEGA Stranger Than Heaven, трейлер Minami: $2.40 за 1000, осталось $15 269 из $24 000; файл на открытой странице не виден.",
+    "Call of Duty MW4 DMZ: $2 за 1000, осталось $7 349 из $17 000; только TikTok и Instagram, кадры официальные.",
+    "GTA Clips (ArthurTV): $1.50 за 1000, осталось $4 260 из $5 000; исходники — его плейлист на YouTube.",
+    "Самые большие бюджеты не про игры: Modo Rips $1.50 (осталось $118 тыс.), BOXABL $2 (осталось $98 тыс.).",
+    "Стоит на владельце: почта для канала TickrateWitness."
+   ],
+   "lines_en": [
+    "Public Content Rewards board read from the PC on 24.12: 22 open campaigns on the first page.",
+    "SEGA Stranger Than Heaven Prologue Demo: $2 per 1000 views, $20,275 of $22,000 left; 4 ready videos to download on the page.",
+    "SEGA Minami Story Trailer: $2.40 per 1000, $15,269 of $24,000 left; no file visible on the public page.",
+    "Call of Duty MW4 DMZ: $2 per 1000, $7,349 of $17,000 left; TikTok and Instagram only.",
+    "GTA Clips (ArthurTV): $1.50 per 1000, $4,260 of $5,000 left; source is his YouTube playlist.",
+    "Biggest non-gaming budgets: Modo Rips $1.50 ($118k left), BOXABL $2 ($98k left).",
+    "Waiting on the owner: an email for the TickrateWitness channel."
+   ],
+   "unknown": "Какие страны засчитываются и правила роликов SEGA видны, скорее всего, только после входа. Сколько просмотров реально наберёт новый канал — неизвестно.",
+   "unknown_en": "Counted countries and SEGA's clip rules are likely visible only after login. Views a new channel will get are unknown.",
+   "sources": [
+    "https://contentrewards.com/c/discover",
+    "https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
+    "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
+    "https://contentrewards.com/c/campaigns/a3402d4f-c615-4805-b5b4-b00fa3572d99",
+    "https://contentrewards.com/c/campaigns/6e9ca548-f36c-42c2-abc0-61f89b4b53ba"
+   ]
   }
  ]
 }
