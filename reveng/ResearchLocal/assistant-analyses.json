@@ -1101,6 +1101,35 @@
     "https://contentrewards.com/c/campaigns/a3402d4f-c615-4805-b5b4-b00fa3572d99",
     "https://contentrewards.com/c/campaigns/6e9ca548-f36c-42c2-abc0-61f89b4b53ba"
    ]
+  },
+  {
+   "id": "rv_a_clip_live_dec25",
+   "made": "2026-12-25",
+   "title": "Нарезка 25.12: SEGA пополнила бюджет, новые игровые кампании",
+   "title_en": "Clipping 25.12: SEGA topped up, new gaming campaigns",
+   "lines": [
+    "Открытая доска Content Rewards, прочитана с ПК 25.12 (первая страница, 20 кампаний).",
+    "SEGA Stranger Than Heaven, трейлер Minami: бюджет вырос с $24 000 до $46 168, осталось $37 218; $2.40 за 1000 просмотров.",
+    "Новая: SEGA, зимняя распродажа в Steam — $5 за 1000, осталось $2 017 из $4 800 (быстро тратится).",
+    "Новая: Coinbase x League of Legends (Mundo Dodgeball) — $1 за 1000, бюджет $10 000 нетронут, открыта сегодня.",
+    "Новые по GTA 6: Foltyn $1.50 (осталось $4 405), Caylus $1.50 (осталось $2 437).",
+    "SEGA демо: без изменений, $2 за 1000, осталось $20 280. Call of Duty DMZ с первой страницы пропала.",
+    "Стоит на владельце: почта для канала TickrateWitness."
+   ],
+   "lines_en": [
+    "Public Content Rewards board read from the PC on 25.12 (first page, 20 campaigns).",
+    "SEGA Minami Story Trailer: budget raised from $24,000 to $46,168, $37,218 left; $2.40 per 1000 views.",
+    "New: SEGA Steam Winter Sale — $5 per 1000, $2,017 of $4,800 left.",
+    "New: Coinbase x League of Legends (Mundo Dodgeball) — $1 per 1000, $10,000 untouched, opened today.",
+    "New GTA 6: Foltyn $1.50 ($4,405 left), Caylus $1.50 ($2,437 left).",
+    "SEGA demo unchanged: $2, $20,280 left. Call of Duty DMZ gone from the first page.",
+    "Waiting on the owner: an email for TickrateWitness."
+   ],
+   "unknown": "Читается только первая страница доски; правила стран и исходники для новых кампаний не проверены.",
+   "unknown_en": "Only the first board page is read; country rules and source files for the new campaigns are not checked.",
+   "sources": [
+    "https://contentrewards.com/c/discover"
+   ]
   }
  ]
 }
