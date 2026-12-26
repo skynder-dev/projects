@@ -1130,6 +1130,35 @@
    "sources": [
     "https://contentrewards.com/c/discover"
    ]
+  },
+  {
+   "id": "rv_a_amazon_onsite_video",
+   "made": "2026-12-26",
+   "title": "Видеообзоры прямо на страницах товаров Amazon: покупателей приводит сам Amazon",
+   "title_en": "Video reviews on Amazon product pages: Amazon brings the buyers",
+   "lines": [
+    "Программа Amazon Influencer: снятый обзор товара Amazon показывает на странице этого товара; если покупатель посмотрел видео нужное время и купил — платят комиссию (правила Amazon).",
+    "Плюс против рекламы: клиентов не надо искать и покупать — трафик идёт со страниц Amazon.",
+    "Ставки за такие покупки (таблица Amazon): 3% мебель, дом, ремонт, сад, животные; 1.75% инструменты; 1.25% кухня, спорт, авто; 1% большинство остального; 0.5% игры, электроника, игрушки, телевизоры.",
+    "С 14.04.2026 платят только за тот же товар (тот же вариант), что был в видео.",
+    "Вход: аккаунт в YouTube, Instagram, TikTok или Facebook; Amazon оценивает качество и вовлечённость, порог подписчиков не публикует.",
+    "Связка с MedEng: обзоры можно снимать на то, что уже есть дома."
+   ],
+   "lines_en": [
+    "Amazon Influencer Program: your product review shows on that product's Amazon page; if the shopper watched long enough and bought, you earn commission (Amazon rules).",
+    "No need to buy traffic — buyers come from Amazon's own pages.",
+    "Onsite rates (Amazon table): 3% furniture, home, home improvement, garden, pets; 1.75% tools; 1.25% kitchen, sports, automotive; 1% most other; 0.5% games, electronics, toys, TVs.",
+    "Since 14.04.2026 only the same product variant as in the video counts.",
+    "Entry: a YouTube, Instagram, TikTok or Facebook account; Amazon judges quality and engagement, no published follower minimum.",
+    "Fits MedEng: reviews can be filmed on things already at home."
+   ],
+   "unknown": "Сколько просмотров и продаж даёт одно видео — неизвестно; цифры «$5000 в месяц» в блогах — рассказы авторов, не проверены. Сколько секунд видео нужно досмотреть, Amazon не пишет. Нужен настоящий товар в кадре.",
+   "unknown_en": "Views and sales per video are unknown; blog claims like $5,000/month are unverified. Amazon doesn't state the minimum watch time. A real product must be on camera.",
+   "sources": [
+    "https://affiliate-program.amazon.com/help/node/topic/G4ARBJC7Z2NK48CA",
+    "https://affiliate-program.amazon.com/help/node/topic/GV7VUCCSS8MQFSQT",
+    "https://affiliate-program.amazon.com/help/operating/compare/ref=amb_link_353005802_1"
+   ]
   }
  ]
 }
