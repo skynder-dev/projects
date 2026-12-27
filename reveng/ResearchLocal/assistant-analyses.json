@@ -1159,6 +1159,33 @@
     "https://affiliate-program.amazon.com/help/node/topic/GV7VUCCSS8MQFSQT",
     "https://affiliate-program.amazon.com/help/operating/compare/ref=amb_link_353005802_1"
    ]
+  },
+  {
+   "id": "rv_a_youtube_shopping",
+   "made": "2026-12-27",
+   "title": "Отметки товаров в роликах YouTube: комиссия с продаж, порог 500 подписчиков",
+   "title_en": "Tagging products in YouTube videos: sales commission, 500-subscriber bar",
+   "lines": [
+    "YouTube Shopping: в своих роликах и Shorts отмечаешь товары чужих брендов, зритель покупает по отметке — тебе комиссия.",
+    "Порог снижен: с 25.03.2026 программа открыта всем в Партнёрской программе YouTube с 500+ подписчиками (блог YouTube).",
+    "Условия входа в Партнёрскую программу при этом пороге: 500 подписчиков, 3 публичных ролика за 90 дней и либо 3000 часов просмотра за год, либо 3 млн просмотров Shorts за 90 дней.",
+    "Совпадает с уже начатой работой: канал нарезки TickrateWitness, когда наберёт порог, может отмечать товары (игровые мышки, клавиатуры и т.п.).",
+    "Процент назначают сами магазины; в программе видно их ставки после входа."
+   ],
+   "lines_en": [
+    "YouTube Shopping: tag other brands' products in your videos and Shorts; viewers buy via the tag and you earn commission.",
+    "Bar lowered: since 25.03.2026 open to all YouTube Partner Program creators with 500+ subscribers (YouTube blog).",
+    "Partner Program entry at that tier: 500 subscribers, 3 public uploads in 90 days, and either 3,000 watch hours in 12 months or 3M Shorts views in 90 days.",
+    "Fits the TickrateWitness clipping channel once it reaches the bar (gaming mice, keyboards, etc.).",
+    "Merchants set the commission rate; rates are visible inside the program."
+   ],
+   "unknown": "Ставки комиссии публично не указаны. Справка Google в одном месте ещё пишет «больше 10 000 подписчиков» — противоречит блогу YouTube; проверить в YouTube Studio («Заработок» → «Программы»).",
+   "unknown_en": "Commission rates are not public. One Google help page still says 10,000+ subscribers, contradicting the YouTube blog; check in YouTube Studio.",
+   "sources": [
+    "https://blog.youtube/creator-and-artist-stories/youtube-shopping-expansion-500-subscribers/",
+    "https://support.google.com/youtube/answer/13376398?hl=en",
+    "https://www.inc.com/annabel-burba/youtube-just-lowered-the-bar-for-affiliate-earnings-now-creators-with-500-subscribers-can-cash-in/91321914"
+   ]
   }
  ]
 }
