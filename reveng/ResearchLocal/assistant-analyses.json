@@ -1192,6 +1192,36 @@
     "https://support.google.com/youtube/answer/13376398?hl=en",
     "https://www.inc.com/annabel-burba/youtube-just-lowered-the-bar-for-affiliate-earnings-now-creators-with-500-subscribers-can-cash-in/91321914"
    ]
+  },
+  {
+   "id": "rv_a_il_unclaimed_finder",
+   "made": "2026-12-28",
+   "title": "Проверено и закрыто: поиск «забытых денег» людей в Иллинойсе за процент",
+   "title_en": "Checked and closed: Illinois unclaimed-property finder for a fee",
+   "lines": [
+    "Идея: штат хранит забытые деньги людей (вклады, возвраты), список открытый; находишь владельца — берёшь процент.",
+    "Закрыто законом Иллинойса: нужна лицензия «finder» от казначея штата; без неё нельзя ни работать, ни рекламироваться.",
+    "Процент не больше 10% от суммы, и только по деньгам, которые лежат у штата больше 24 месяцев; более ранний договор недействителен.",
+    "Если плата «по результату» — к заявке нужна действующая лицензия частного детектива Иллинойса.",
+    "Деньги владелец может забрать сам бесплатно через сайт штата — наша услуга легко обходится.",
+    "Вывод: не брать."
+   ],
+   "lines_en": [
+    "Idea: the state holds people's forgotten money; the list is public; find the owner and take a cut.",
+    "Closed by Illinois law: a finder license from the State Treasurer is required to act or advertise.",
+    "Fee capped at 10%, only for property held over 24 months; earlier agreements are void.",
+    "A contingent fee also requires an active Illinois private detective license.",
+    "Owners can claim free on the state site — easy to bypass us.",
+    "Verdict: skip."
+   ],
+   "unknown": "Цена и срок получения лицензии finder не проверены — смысла нет при таких ограничениях.",
+   "unknown_en": "Finder license cost and timing not checked — not worth it under these limits.",
+   "sources": [
+    "https://www.illinoistreasurer.gov/?p=11602",
+    "https://lig.ilga.gov/legislation/ilcs/documents/076510260K15-1302.htm",
+    "https://witnessslips.ilga.gov/ftp/JCAR/AdminCode/074/074007600E06500R.html",
+    "https://my.ilga.gov/ftp/JCAR/AdminCode/074/074007600E06510R.html"
+   ]
   }
  ]
 }
