@@ -1222,6 +1222,35 @@
     "https://witnessslips.ilga.gov/ftp/JCAR/AdminCode/074/074007600E06500R.html",
     "https://my.ilga.gov/ftp/JCAR/AdminCode/074/074007600E06510R.html"
    ]
+  },
+  {
+   "id": "rv_a_il_signing_agent",
+   "made": "2026-12-29",
+   "title": "Выездной нотариус на подписание ипотек (signing agent) в Иллинойсе",
+   "title_en": "Mobile notary / loan signing agent in Illinois",
+   "lines": [
+    "Суть: титульные компании и сервисы подписаний (например, Snapdocs, бесплатно для агентов) сами присылают заказы — приехать к заёмщику с пакетом ипотечных документов, проследить подписи, заверить. Клиента приводит платформа, обходить незачем.",
+    "Вход в Иллинойсе (Нотариальный закон 2022): курс и экзамен от одобренного штатом провайдера, бонд $5 000, заявка на сайте Секретаря штата, пошлина $15; комиссия на 4 года.",
+    "Старт по данным NNA: бонд $44 + пошлина $15 + печать $30 + журнал $30–55 = $178–203; выдача 5–8 недель.",
+    "Деньги: за само заверение в Иллинойсе максимум $5 за действие (электронное — $25). Платят за выезд и работу агента — ограничений штата на это нет.",
+    "Подходит без голоса по телефону: заказы через приложение, общение — на месте с бумагами."
+   ],
+   "lines_en": [
+    "Title companies and signing services (e.g. Snapdocs, free for agents) send jobs: bring a mortgage package to the borrower, oversee signing, notarize. The platform brings the client.",
+    "Illinois entry (Notary Act 2022): state-approved course and exam, $5,000 bond, Secretary of State online application, $15 fee; 4-year commission.",
+    "Start cost per NNA: bond $44 + fee $15 + seal $30 + journal $30–55 = $178–203; 5–8 weeks to issue.",
+    "Notarization itself capped at $5 per act in Illinois ($25 electronic); travel and signing-agent work are not capped.",
+    "No phone voice needed: jobs via app, in-person paperwork."
+   ],
+   "unknown": "Сколько платят за одно подписание в Чикаго — только из каталогов ($75–200, не проверено); зарплатные сайты противоречат друг другу ($40k vs $89k). Сколько заказов реально даёт Snapdocs новичку — неизвестно. Нужна машина и выезды; требования к гражданству/резидентству для нотариуса не проверены.",
+   "unknown_en": "Per-signing pay in Chicago only from directories ($75–200, unverified); salary sites conflict. Job volume for a newcomer unknown. Needs a car; citizenship/residency rules not checked.",
+   "sources": [
+    "https://www.nationalnotary.org/illinois",
+    "https://www.ilga.gov/legislation/ilcs/documents/000503120K2-103.htm",
+    "https://nationalnotary.org/notary-bulletin/blog/2024/05/hotline-how-much-charge-basic-notarization",
+    "https://www.moneycrashers.com/notary-loan-signings/",
+    "https://mobilenotarynet.com/directory/states/illinois/cities/cary/services/loan-signing-agent"
+   ]
   }
  ]
 }
