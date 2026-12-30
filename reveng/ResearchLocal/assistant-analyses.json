@@ -1251,6 +1251,32 @@
     "https://www.moneycrashers.com/notary-loan-signings/",
     "https://mobilenotarynet.com/directory/states/illinois/cities/cary/services/loan-signing-agent"
    ]
+  },
+  {
+   "id": "rv_a_il_process_server",
+   "made": "2026-12-30",
+   "title": "Проверено и закрыто: вручение судебных бумаг (process server) в Иллинойсе",
+   "title_en": "Checked and closed: process serving in Illinois",
+   "lines": [
+    "Идея: юрфирмы через приложения раздают задания вручить повестку/иск; платят за каждое вручение.",
+    "Закон Иллинойса (735 ILCS 5/2-202): без назначения суда вручать может только лицензированный частный детектив или зарегистрированный сотрудник детективного агентства.",
+    "Округ Кука (Чикаго, больше 3 млн жителей): частный вручающий — только по назначению суда, и обязан носить нагрудную камеру и записывать все попытки.",
+    "Самому, без лицензии детектива или работы в агентстве, — нельзя. Работа в агентстве — это найм, а не своё дело.",
+    "Вывод: не брать."
+   ],
+   "lines_en": [
+    "Idea: law firms dispatch serve jobs via apps; paid per serve.",
+    "Illinois law (735 ILCS 5/2-202): without court appointment only a licensed private detective or a registered employee of a detective agency may serve.",
+    "Cook County (3M+ population): private servers only by court appointment, with a body camera recording all attempts.",
+    "Not possible solo without a detective license; agency work is employment, not a business.",
+    "Verdict: skip."
+   ],
+   "unknown": "Цена и срок лицензии частного детектива не проверены — для этой цели не имеет смысла.",
+   "unknown_en": "Private detective license cost/time not checked — not worth it for this.",
+   "sources": [
+    "https://www.ilga.gov/Documents/legislation/ilcs/documents/073500050K2-202.htm",
+    "https://ilga.gov/legislation/99/HB/09900HB6327.htm"
+   ]
   }
  ]
 }
