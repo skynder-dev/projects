@@ -1277,6 +1277,37 @@
     "https://www.ilga.gov/Documents/legislation/ilcs/documents/073500050K2-202.htm",
     "https://ilga.gov/legislation/99/HB/09900HB6327.htm"
    ]
+  },
+  {
+   "id": "rv_a_il_court_interpreter",
+   "made": "2026-12-31",
+   "title": "Судебный переводчик русского/румынского в судах Иллинойса",
+   "title_en": "Russian/Romanian court interpreter in Illinois courts",
+   "lines": [
+    "Заказчик — сами суды: по политике Верховного суда Иллинойса суд обязан дать переводчика каждому участнику, плохо знающему английский; переводчиков берут из реестра штата. Рекламы не нужно.",
+    "Русский и румынский среди частых языков в судах Иллинойса (сайт судов).",
+    "Путь: письменный экзамен ($50, 135 вопросов, проходной 80%) + двухдневное обучение ($200) + устный экзамен ($225; для русского есть полный) или устное собеседование ($130, для языков без экзамена).",
+    "Итого вход примерно $380–475. Без устного экзамена — статус «registered» (ниже «certified»).",
+    "Деньги: единой ставки нет — каждый окружной суд платит по своему бюджету. Штат возмещает судам $39/час за переводчика со статусом «registered».",
+    "Звонков не нужно: назначения раздаёт администратор суда."
+   ],
+   "lines_en": [
+    "Client is the courts: Illinois policy requires an interpreter for every limited-English party; courts pick from the state registry. No marketing.",
+    "Russian and Romanian are among prevalent languages in Illinois courts.",
+    "Path: written exam ($50, 135 questions, 80% to pass) + two-day orientation ($200) + oral exam ($225; full exam exists for Russian) or oral proficiency interview ($130).",
+    "Entry ~ $380–475. Without the oral exam you are 'registered', below 'certified'.",
+    "Pay: no set rate — each circuit court sets its own. The state reimburses courts $39/hour for registered interpreters.",
+    "No phone calls: assignments come from court administrators."
+   ],
+   "unknown": "Сколько платит суд округа Кук/Кейн/ДюПейдж за час или день — не найдено. Сколько назначений в месяц на русский/румынский — неизвестно. Нужен «почти родной» английский и перевод синхронно вслух в зале суда — это личная работа голосом, лицом к лицу.",
+   "unknown_en": "Actual hourly/daily pay in Cook/Kane/DuPage not found. Monthly assignment volume unknown. Requires near-native English and live in-court interpreting.",
+   "sources": [
+    "https://illinoiscourts.gov/public/find-a-language-interpreter/language-interpreter-getting-certified",
+    "https://www.illinoiscourts.gov/News/1469/2025-language-access-updates/news-detail/",
+    "https://24thcircuit.illinoiscourts.gov/wp-content/uploads/FAQ_Court_Interpreters.pdf",
+    "https://courts.illinois.gov/public/find-a-language-interpreter",
+    "https://courts.illinois.gov/public/find-a-language-interpreter/language-interpreter-getting-certified"
+   ]
   }
  ]
 }
